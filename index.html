@@ -43,107 +43,21 @@
     </style>
 
 </head>
-<body>
+<body id="top">
     
   <div class="overflow-x-hidden relative w-full">
        <!--Navbar-->
-    <nav class="bg-deepBlue">
-      <div class="relative w-[1080px] mx-auto flex items-center justify-between ">
-
-          <!-- logo -->
-          <a href="/" class="cursor-pointer py-7 pr-7">
-              <img
-              src="./images/logo.svg"
-              width="125px"
-              height="30px"/>
-          </a>
-
-          <ul class="flex space-x-6">
-              <li class="text-white font-mullish py-7 hover:text-lightBlue cursor-pointer
-               transition-all duration-200 relative group hidden lg:block">
-              <a href="#">Payments</a>
-
-              <div class="absolute bottom-0 w-full h-1 bg-lightBlue hidden group-hover:block
-              transition-all duration-200" ></div>
-              </li>
-
-              <li class="text-white font-mullish py-7 hover:text-lightBlue cursor-pointer
-               transition-all duration-200 relative group hidden lg:block">
-              <a href="#">Banking</a>
-
-              <div class="absolute bottom-0 w-full h-1 bg-lightBlue hidden group-hover:block
-              transition-all duration-200" ></div>
-              </li>
-
-
-              <li class="text-white font-mullish py-7 hover:text-lightBlue cursor-pointer
-               transition-all duration-200 relative group hidden lg:block">
-              <a href="#">Corporate Card</a>
-
-              </li>
-
-
-              <li class="text-white font-mullish py-7 hover:text-lightBlue cursor-pointer
-               transition-all duration-200 relative group hidden lg:block">
-              <a href="#">Payroll</a>
-
-              </li>
-
-
-              <li class="text-white font-mullish py-7 hover:text-lightBlue cursor-pointer
-               transition-all duration-200 relative group hidden lg:block">
-              <a href="#">Resources</a>
-
-              <div class="absolute bottom-0 w-full h-1 bg-lightBlue hidden group-hover:block
-              transition-all duration-200" ></div>
-              </li>
-
-
-              <li class="text-white font-mullish py-7 hover:text-lightBlue cursor-pointer
-               transition-all duration-200 relative group hidden lg:block">
-              <a href="#">Support</a>
-
-              <div class="absolute bottom-0 w-full h-1 bg-lightBlue hidden group-hover:block
-              transition-all duration-200" ></div>
-              </li>
-              
-
-              <li class="text-white font-mullish py-7 hover:text-lightBlue cursor-pointer
-               transition-all duration-200 relative group hidden lg:block">
-              <a href="#">Pricing</a>
-
-              <div class="absolute bottom-0 w-full h-1 bg-lightBlue hidden group-hover:block
-              transition-all duration-200" ></div>
-              </li>
-          </ul>
-
-          <div class="flex space-x-6">
-              <img
-                  src="./images/india-flag.svg"
-                  width="28px"
-                  height="20px"
-                  class="hidden lg:block"
-                  />
-              <button class="py-3 px-5 font-mullish text-white border-lightBlue border
-              rounded-sm text-sm  font-bold">Log in</button>
-              <button class="py-3 px-4 font-mullish rounded-sm text-sm font-bold
-              bg-white text-lightBlue300 border transition-all duration-200
-              hover:text-lightBlue500 hidden lg:flex">Sign Up
-              <svg
-              viewBox="0 0 24 24"
-              focusable="false"
-              class="w-[14px] h-[14px] ml-3"
-            >
-              <path
-                fill="currentColor"
-                d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"
-              ></path>
-            </svg></button>
-          </div>
-
-
+    <nav aria-label="Main navigation" class="bg-deepBlue">
+      <div class="mx-auto max-w-[1080px] px-4 py-5 flex flex-wrap items-center justify-between gap-4">
+        <a href="#top" aria-label="Razorpay clone home"><img src="./images/logo.svg" width="125" height="30" alt="Razorpay" /></a>
+        <div class="flex flex-wrap gap-4 text-white font-mullish">
+          <a class="hover:text-lightBlue" href="#payments">Payments</a>
+          <a class="hover:text-lightBlue" href="#banking">Banking</a>
+          <a class="hover:text-lightBlue" href="#corporate-cards">Corporate cards</a>
+          <a class="hover:text-lightBlue" href="#features">Features</a>
+        </div>
       </div>
-  </nav>
+    </nav>
 
   <!--Hero Section-->
   <section
@@ -190,7 +104,7 @@
 
       <div class="relative w-11/12 max-w-[1080px] mx-auto pt-4">
           <!--heading-->
-          <h2 class="font-mullish text-center text-2xl leading-[1.2] font-extrabold hidden md:block">Accept Payments with Razorpay Payment Suite</h2>
+          <h2 class="font-mullish text-center text-2xl leading-[1.2] font-extrabold hidden md:block" id="payments">Accept Payments with Razorpay Payment Suite</h2>
           
           <h2 class="font-mullish text-center text-5xl leading-[1.2] font-extrabold  md:hidden">Explore Razorpay Payment Suite</h2>
 
@@ -598,7 +512,7 @@
   class="w-10/12 max-w-[1080px]  mx-auto relative pt-4 ">
 
           <h2 class="font-mullish text-center text-2xl leading-[1.2] text-white font-bold"
-          >Explore Razorpay Business Banking</h2>
+           id="banking">Explore Razorpay Business Banking</h2>
           <div class="w-6 h-1 bg-greenLight mx-auto mt-4 mb-6"></div>
 
 
@@ -932,7 +846,7 @@
               bg-white" >
                   <img src="./images/razorpayXicon.svg" alt=""
                   class="w-10 h-10">
-                  <h3 class="font-mullish text-lg font-bold pt-4">Corporate Cards</h3>
+                  <h3 class="font-mullish text-lg font-bold pt-4" id="corporate-cards">Corporate Cards</h3>
                   <p
                   class="font-mullish py-3 text-grayText leading-normal"
                   >Simplify your recurring, international and team expenses with savings on every spend. Save upto 10 lacs every month.</p>
@@ -1039,7 +953,7 @@
   <section class="w-full bg-[url(/images/core-features-sectionBg.svg)] 
   bg-no-repeat bg-cover bg-center mt-14 relative corefeaturesection">
       <div class="relative w-11/12 max-w-[1080px] mx-auto pt-4">
-          <h2 class="font-mullish font-bold text-2xl text-center text-deepBlueHead e">Features</h2>
+          <h2 class="font-mullish font-bold text-2xl text-center text-deepBlueHead e" id="features">Features</h2>
           <div class="w-6 h-1 bg-greenLight mx-auto mt-4 mb-6"></div>
           <p
           class="font-mullish text-center max-w-[450px]  text-deepBlueHead  mx-auto"
